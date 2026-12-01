@@ -1,6 +1,11 @@
 <p align="center">
-  <img src="assets/profile-header.svg" width="100%" alt="Yash Panpaliya. Full-stack developer and AI builder in Pune, India.">
+  <a href="https://www.yashpanpaliya.dev/">
+    <img src="https://www.yashpanpaliya.dev/yp-logo.svg" width="88" height="88" alt="YP monogram">
+  </a>
 </p>
+
+<h1 align="center">Yash Panpaliya</h1>
+<p align="center">Full-stack developer and AI builder · Pune, India</p>
 
 <p align="center">
   <a href="https://www.yashpanpaliya.dev/">Portfolio</a> ·
