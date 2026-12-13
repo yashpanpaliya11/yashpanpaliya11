@@ -16,7 +16,7 @@ I freelance for small businesses and study computer science at Ajeenkya DY Patil
 
 <h2 align="center">Selected work</h2>
 
-<table>
+<table align="center">
   <tr>
     <td colspan="2" valign="top">
       <a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/commitflix-3d.png"><img align="right" src="assets/commitflix-3d.webp" width="24%" alt=""></picture></a>
@@ -30,13 +30,13 @@ I freelance for small businesses and study computer science at Ajeenkya DY Patil
     <td width="50%" align="center" valign="top">
       <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spyfolio-3d.png"><img align="middle" src="assets/spyfolio-3d.webp" width="128" alt=""></picture></a>
       <h3><a href="https://spyfolio.tech/">Spyfolio ↗</a></h3>
-      <p>Compare SaaS pricing, features and plan limits.</p>
+      <p>Find SaaS competitors and compare pricing, limits and integrations.</p>
       <a href="https://spyfolio.tech/">Try it</a> · <a href="https://yashpanpaliya.dev/project/spyfolio">Case study</a>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/crm-3d.png"><img align="middle" src="assets/crm-3d.webp" width="128" alt=""></picture></a>
       <h3><a href="https://github.com/yashpanpaliya11/CRM-Gharpayy">Lead CRM ↗</a></h3>
-      <p>Track leads on a real-time Kanban board.</p>
+      <p>Track leads on a live Kanban board built with React and Firebase.</p>
       <a href="https://crm-gharpayy.vercel.app/">Live demo</a> · <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy">Source</a>
     </td>
   </tr>
