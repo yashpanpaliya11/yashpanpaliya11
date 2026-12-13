@@ -1,23 +1,28 @@
-<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dusk-orbit.png"><img width="100%" src="assets/dusk-orbit.webp" alt="Yash Panpaliya · Full-stack developer and AI builder · Portfolio"></picture></a>
+<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait-3d.png"><img align="right" src="assets/portrait-3d.webp" width="30%" alt="Yash’s café portrait"></picture></a>
 
-<p align="center">
-  <strong><a href="https://yashpanpaliya.dev/">Portfolio</a></strong> &nbsp; / &nbsp;
-  <a href="https://yashpanpaliya.dev/#paid-works">Client work</a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/yash-panpaliya-ba95a0388/">LinkedIn</a> &nbsp; / &nbsp;
-  <a href="mailto:yashpanpaliya11@gmail.com">Email</a>
-</p>
+# Yash Panpaliya
 
-I’m **Yash**, a freelance developer in Pune, India. I build developer tools and business apps while studying computer science at Ajeenkya DY Patil University.
+**Full-stack developer · Pune, India**
+
+I build developer tools and business apps for small teams. I freelance while studying computer science at Ajeenkya DY Patil University.
+
+[Portfolio](https://yashpanpaliya.dev/) · [Client work](https://yashpanpaliya.dev/#paid-works) · [LinkedIn](https://www.linkedin.com/in/yash-panpaliya-ba95a0388/) · [Email](mailto:yashpanpaliya11@gmail.com)
+
+<br clear="right">
 
 ## Projects
 
-<p align="center">
-<a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dusk-play.png"><img width="32%" src="assets/dusk-play.webp" alt="CommitFlix · Git timeline"></picture></a> <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dusk-planet.png"><img width="32%" src="assets/dusk-planet.webp" alt="Spyfolio · SaaS research"></picture></a> <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/dusk-crm.png"><img width="32%" src="assets/dusk-crm.webp" alt="Lead Management CRM · Sales pipeline"></picture></a>
-</p>
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/commitflix-3d.png"><img align="middle" src="assets/commitflix-3d.webp" width="46" alt=""></picture> <a href="https://github.com/yashpanpaliya11/commitflix">CommitFlix</a></h3>
 
-- **[CommitFlix](https://github.com/yashpanpaliya11/commitflix)** runs two Git commits side by side so you can pinpoint a regression. [Live demo](https://commitflix-demo.vercel.app/) · [npm](https://www.npmjs.com/package/commitflix)
-- **[Spyfolio](https://spyfolio.tech/)** finds competitors from a company URL and compares pricing, plan limits, features and integrations.
-- **[Lead Management CRM](https://github.com/yashpanpaliya11/CRM-Gharpayy)** tracks prospects on a real-time Kanban board built with React and Firebase. [Live demo](https://crm-gharpayy.vercel.app/)
+Run two Git commits side by side to see where a bug first appeared. [Live demo](https://commitflix-demo.vercel.app/) · [npm](https://www.npmjs.com/package/commitflix)
+
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spyfolio-3d.png"><img align="middle" src="assets/spyfolio-3d.webp" width="46" alt=""></picture> <a href="https://spyfolio.tech/">Spyfolio</a></h3>
+
+Enter a company URL to find competitors and compare pricing, plan limits, features and integrations.
+
+<h3><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/crm-3d.png"><img align="middle" src="assets/crm-3d.webp" width="46" alt=""></picture> <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy">Lead Management CRM</a></h3>
+
+Track prospects on a real-time Kanban board built with React and Firebase. [Live demo](https://crm-gharpayy.vercel.app/)
 
 <details>
 <summary><strong>More projects · DukaanMate and SahakarSetu</strong></summary>
@@ -29,14 +34,20 @@ I’m **Yash**, a freelance developer in Pune, India. I build developer tools an
 
 ## My stack
 
-<picture>
-  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="assets/dusk-stack-mobile.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dusk-stack.png">
-  <source media="(max-width: 650px)" srcset="assets/dusk-stack-mobile.webp">
-  <img width="100%" src="assets/dusk-stack.webp" alt="React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n">
-</picture>
+<p>
+  <a href="https://react.dev/" title="React"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/react-3d.png"><img align="middle" src="assets/react-3d.webp" width="58" alt="React"></picture></a>
+  <a href="https://www.typescriptlang.org/" title="TypeScript"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/typescript-3d.png"><img align="middle" src="assets/typescript-3d.webp" width="58" alt="TypeScript"></picture></a>
+  <a href="https://tailwindcss.com/" title="Tailwind CSS"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tailwind-3d.png"><img align="middle" src="assets/tailwind-3d.webp" width="58" alt="Tailwind CSS"></picture></a>
+  <a href="https://nodejs.org/" title="Node.js"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/node-3d.png"><img align="middle" src="assets/node-3d.webp" width="58" alt="Node.js"></picture></a>
+  <a href="https://www.python.org/" title="Python"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/python-3d.png"><img align="middle" src="assets/python-3d.webp" width="58" alt="Python"></picture></a>
+  <a href="https://www.postgresql.org/" title="PostgreSQL"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/postgres-3d.png"><img align="middle" src="assets/postgres-3d.webp" width="58" alt="PostgreSQL"></picture></a>
+  <a href="https://supabase.com/" title="Supabase"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/supabase-3d.png"><img align="middle" src="assets/supabase-3d.webp" width="58" alt="Supabase"></picture></a>
+  <a href="https://n8n.io/" title="n8n"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/n8n-3d.png"><img align="middle" src="assets/n8n-3d.webp" width="58" alt="n8n"></picture></a>
+</p>
 
-I also use Express for REST APIs, Firebase for real-time data and retrieval-augmented generation for AI search.
+**Frontend** · React, TypeScript, Tailwind CSS<br>
+**Backend** · Node.js, Express, Python, PostgreSQL, Supabase, Firebase<br>
+**Automation** · n8n, LLM APIs, retrieval-augmented generation
 
 ## Experience
 
