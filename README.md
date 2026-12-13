@@ -1,4 +1,4 @@
-<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit.png"><img width="100%" src="assets/orbit.webp" alt="Yash Panpaliya · Full-stack developer and AI builder · Portfolio"></picture></a>
+<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/classic-orbit.png"><img width="100%" src="assets/classic-orbit.webp" alt="Yash Panpaliya · Full-stack developer and AI builder · Portfolio"></picture></a>
 
 <p align="center">
   <strong><a href="https://yashpanpaliya.dev/">Portfolio</a></strong> &nbsp; / &nbsp;
@@ -12,7 +12,7 @@ I’m **Yash**, a freelance developer in Pune, India. I build developer tools an
 ## Projects
 
 <p align="center">
-<a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/play.png"><img width="32%" src="assets/play.webp" alt="CommitFlix · Git timeline"></picture></a> <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet.png"><img width="32%" src="assets/planet.webp" alt="Spyfolio · SaaS research"></picture></a> <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/crm.png"><img width="32%" src="assets/crm.webp" alt="Lead Management CRM · Sales pipeline"></picture></a>
+<a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/classic-play.png"><img width="32%" src="assets/classic-play.webp" alt="CommitFlix · Git timeline"></picture></a> <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/classic-planet.png"><img width="32%" src="assets/classic-planet.webp" alt="Spyfolio · SaaS research"></picture></a> <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/classic-crm.png"><img width="32%" src="assets/classic-crm.webp" alt="Lead Management CRM · Sales pipeline"></picture></a>
 </p>
 
 - **[CommitFlix](https://github.com/yashpanpaliya11/commitflix)** runs two Git commits side by side so you can pinpoint a regression. [Live demo](https://commitflix-demo.vercel.app/) · [npm](https://www.npmjs.com/package/commitflix)
@@ -29,7 +29,12 @@ I’m **Yash**, a freelance developer in Pune, India. I build developer tools an
 
 ## My stack
 
-![React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n](assets/stack.svg)
+<picture>
+  <source media="(max-width: 650px) and (prefers-reduced-motion: reduce)" srcset="assets/stack-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.png">
+  <source media="(max-width: 650px)" srcset="assets/stack-mobile.webp">
+  <img width="100%" src="assets/stack.webp" alt="React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n">
+</picture>
 
 I also use Express for REST APIs, Firebase for real-time data and retrieval-augmented generation for AI search.
 
