@@ -1,6 +1,6 @@
 <h1><img src="assets/yp.svg" width="38" align="middle" alt=""> Yash Panpaliya</h1>
 
-<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait-3d.png"><img align="right" src="assets/portrait-3d.webp" width="35%" alt="Yash’s café portrait"></picture></a>
+<a href="https://yashpanpaliya.dev/"><img align="right" src="assets/cafe-sunset.svg" width="35%" alt="Yash resting with a book against a red mountain sunset"></a>
 
 ### Full-stack developer · Pune, India
 
