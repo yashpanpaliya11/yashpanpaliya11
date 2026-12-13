@@ -6,40 +6,58 @@
 </a>
 
 <p align="center">
-  <strong><a href="https://yashpanpaliya.dev/">yashpanpaliya.dev</a></strong> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/yash-panpaliya-ba95a0388/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://x.com/yashpanpaliya">X</a> &nbsp; · &nbsp;
-  <a href="https://www.producthunt.com/@yashpanpaliya">Product Hunt</a> &nbsp; · &nbsp;
+  <strong><a href="https://yashpanpaliya.dev/">Portfolio</a></strong> &nbsp; / &nbsp;
+  <a href="https://yashpanpaliya.dev/#paid-works">Client work</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/yash-panpaliya-ba95a0388/">LinkedIn</a> &nbsp; / &nbsp;
   <a href="mailto:yashpanpaliya11@gmail.com">Email</a>
 </p>
 
-I’m Yash, a freelance developer studying computer science at Ajeenkya DY Patil University. I build tools for developers and small businesses, from a Git history player to a voice assistant that books appointments in Hindi.
+I’m **Yash Panpaliya**, a freelance full-stack developer based in Pune, India. I study computer science at Ajeenkya DY Patil University and build tools for developers and small businesses.
 
-## Featured projects
+## Selected work
 
-**[CommitFlix](https://github.com/yashpanpaliya11/commitflix)** &nbsp; · &nbsp; [Live demo](https://commitflix-demo.vercel.app/) &nbsp; · &nbsp; [npm](https://www.npmjs.com/package/commitflix)<br>
-Run two versions of your app side by side to see which commit introduced a bug. Each version runs in its own Git worktree.
+[![CommitFlix — Run two Git commits side by side](assets/commitflix.svg)](https://github.com/yashpanpaliya11/commitflix)
 
-**[Spyfolio](https://spyfolio.tech/)**<br>
-Enter a SaaS product’s URL to find competitors and compare their pricing, plan limits, features, and integrations.
+Track down a regression by running each version in its own Git worktree. Try it with `npx commitflix demo` or open the [live demo](https://commitflix-demo.vercel.app/). [View on npm ↗](https://www.npmjs.com/package/commitflix)
 
-**[Hindi Voice Appointment Agent](https://yashpanpaliya.dev/project/voice-agent)**<br>
-Callers can book appointments in Hindi over the phone. The agent coordinates scheduling through Cal.com and n8n.
+[![Spyfolio — Compare SaaS pricing, limits and features](assets/spyfolio.svg)](https://spyfolio.tech/)
+
+Give Spyfolio a company URL. It finds competing products and shows which features and integrations each plan includes. [Explore Spyfolio ↗](https://spyfolio.tech/)
+
+[![Hindi Voice Agent — Book appointments by phone in Hindi](assets/voice.svg)](https://yashpanpaliya.dev/project/voice-agent)
+
+Callers speak Hindi to an ElevenLabs agent over Twilio. An n8n workflow checks availability and books the appointment in Cal.com. [Read the case study ↗](https://yashpanpaliya.dev/project/voice-agent)
 
 <details>
-<summary><strong>More projects and experience</strong></summary>
+<summary><strong>More projects · DukaanMate and SahakarSetu</strong></summary>
 
 - **[DukaanMate](https://yashpanpaliya.dev/project/dukaan-mate)** turns spoken orders into retail transactions using Gemini. It reached the top 8 at CoNSTruct 2025.
 - **[SahakarSetu](https://github.com/AnkitPandit120/SahakarSetu)** offers multilingual legal assistance for cooperatives. I led Team Synxis to the university’s top 10 in Smart India Hackathon selection.
-- **[Observal](https://github.com/yashpanpaliya11/Observal)** · AI Engineering Intern, May–July 2026. I built outreach workflows with Claude and n8n, routed drafts to Telegram, and added WhatsApp notifications.
-- **Freelance work** · I built [Saray & Valley’s order tracking and billing platform](https://tailor-queue.vercel.app/) and worked on a [multilingual hospital website demo](https://novahospitaltest1.vercel.app/).
 
 </details>
 
+## Experience
+
+**[Observal](https://github.com/yashpanpaliya11/Observal) · AI Engineering Intern**<br>
+May–July 2026
+
+I built outreach workflows with Claude and n8n that sent drafts to Telegram for review and delivered notifications over WhatsApp.
+
+**[Freelance development](https://yashpanpaliya.dev/#paid-works)**
+
+I built [Saray & Valley’s order tracking and billing platform](https://tailor-queue.vercel.app/) and worked on a [multilingual hospital website demo](https://novahospitaltest1.vercel.app/).
+
 ## Tools I use
 
-- **Web** · React, TypeScript, Tailwind CSS
-- **Backend and data** · Node.js, Express, REST APIs, PostgreSQL, Supabase, Firebase
-- **AI and automation** · Python, n8n, LLM APIs, RAG
+![React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n](assets/tools.svg)
 
-[See my contribution calendar and streaks ↗](https://yashpanpaliya.dev/#github-activity)
+I also build REST APIs with Express, use Firebase for real-time data, and connect language models to search with retrieval-augmented generation.
+
+---
+
+<p align="center">
+  <strong><a href="https://yashpanpaliya.dev/">yashpanpaliya.dev</a></strong><br>
+  <a href="https://yashpanpaliya.dev/#github-activity">GitHub activity</a> &nbsp; · &nbsp;
+  <a href="https://x.com/yashpanpaliya">X</a> &nbsp; · &nbsp;
+  <a href="https://www.producthunt.com/@yashpanpaliya">Product Hunt</a>
+</p>
