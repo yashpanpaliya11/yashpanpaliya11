@@ -1,6 +1,6 @@
-<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait-3d.png"><img align="right" src="assets/portrait-3d.webp" width="30%" alt="Yash’s café portrait"></picture></a>
-
 # Yash Panpaliya
+
+<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/portrait-3d.png"><img align="right" src="assets/portrait-3d.webp" width="35%" alt="Yash’s café portrait"></picture></a>
 
 **Full-stack developer · Pune, India**
 
