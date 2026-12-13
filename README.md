@@ -7,17 +7,17 @@
   <a href="mailto:yashpanpaliya11@gmail.com">Email</a>
 </p>
 
-I’m **Yash**, a freelance developer in Pune, India. I build developer tools and voice apps while studying computer science at Ajeenkya DY Patil University.
+I’m **Yash**, a freelance developer in Pune, India. I build developer tools and business apps while studying computer science at Ajeenkya DY Patil University.
 
 ## Projects
 
 <p align="center">
-<a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/play.png"><img width="32%" src="assets/play.webp" alt="CommitFlix · Git timeline"></picture></a> <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet.png"><img width="32%" src="assets/planet.webp" alt="Spyfolio · SaaS research"></picture></a> <a href="https://yashpanpaliya.dev/project/voice-agent"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sound.png"><img width="32%" src="assets/sound.webp" alt="Hindi Voice Agent · AI scheduling"></picture></a>
+<a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/play.png"><img width="32%" src="assets/play.webp" alt="CommitFlix · Git timeline"></picture></a> <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet.png"><img width="32%" src="assets/planet.webp" alt="Spyfolio · SaaS research"></picture></a> <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/crm.png"><img width="32%" src="assets/crm.webp" alt="Lead Management CRM · Sales pipeline"></picture></a>
 </p>
 
 - **[CommitFlix](https://github.com/yashpanpaliya11/commitflix)** runs two Git commits side by side so you can pinpoint a regression. [Live demo](https://commitflix-demo.vercel.app/) · [npm](https://www.npmjs.com/package/commitflix)
 - **[Spyfolio](https://spyfolio.tech/)** finds competitors from a company URL and compares pricing, plan limits, features and integrations.
-- **[Hindi Voice Agent](https://yashpanpaliya.dev/project/voice-agent)** books appointments over the phone in Hindi using ElevenLabs, Twilio, n8n and Cal.com.
+- **[Lead Management CRM](https://github.com/yashpanpaliya11/CRM-Gharpayy)** tracks prospects on a real-time Kanban board built with React and Firebase. [Live demo](https://crm-gharpayy.vercel.app/)
 
 <details>
 <summary><strong>More projects · DukaanMate and SahakarSetu</strong></summary>
