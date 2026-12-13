@@ -1,6 +1,6 @@
 <h1><img src="assets/yp.svg" width="38" align="middle" alt=""> Yash Panpaliya</h1>
 
-<a href="https://yashpanpaliya.dev/"><img align="right" src="assets/ascii-portrait.svg" width="35%" alt="Animated ASCII portrait of Yash reclining with a book over his face"></a>
+<a href="https://yashpanpaliya.dev/"><img align="right" src="assets/ascii-portrait-live.svg" width="40%" alt="Animated ASCII portrait of Yash reclining with a book over his face"></a>
 
 ### Full-stack developer · Pune, India
 
