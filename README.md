@@ -1,5 +1,8 @@
 <a href="https://yashpanpaliya.dev/">
-  <img src="assets/profile-header.svg" width="100%" alt="Yash Panpaliya · Full-stack developer and AI builder in Pune, India · Visit yashpanpaliya.dev">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cafe-orbit.png">
+    <img src="assets/cafe-orbit.gif" width="100%" alt="Yash Panpaliya · Portfolio sections orbiting a café portrait · Visit yashpanpaliya.dev">
+  </picture>
 </a>
 
 <p align="center">
