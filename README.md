@@ -16,35 +16,31 @@ I freelance for small businesses and study computer science at Ajeenkya DY Patil
 
 <h2 align="center">Selected work</h2>
 
-<a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/commitflix-3d.png"><img align="left" src="assets/commitflix-3d.webp" width="15%" alt=""></picture></a>
-
-### CommitFlix
-
-Compare two versions of an app side by side to find the commit that introduced a bug.
-
-[Live demo ↗](https://commitflix-demo.vercel.app/) · [npm](https://www.npmjs.com/package/commitflix) · [Source](https://github.com/yashpanpaliya11/commitflix)
-
-<br clear="left">
-
-<a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spyfolio-3d.png"><img align="left" src="assets/spyfolio-3d.webp" width="15%" alt=""></picture></a>
-
-### Spyfolio
-
-Find competitors from a company URL and compare pricing, plan limits, features and integrations.
-
-[Try Spyfolio ↗](https://spyfolio.tech/) · [Case study](https://yashpanpaliya.dev/project/spyfolio)
-
-<br clear="left">
-
-<a href="https://github.com/yashpanpaliya11/CRM-Gharpayy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/crm-3d.png"><img align="left" src="assets/crm-3d.webp" width="15%" alt=""></picture></a>
-
-### Lead Management CRM
-
-Move leads through a real-time Kanban pipeline built with React and Firebase.
-
-[Live demo ↗](https://crm-gharpayy.vercel.app/) · [Source](https://github.com/yashpanpaliya11/CRM-Gharpayy)
-
-<br clear="left">
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/commitflix-3d.png"><img align="right" src="assets/commitflix-3d.webp" width="24%" alt=""></picture></a>
+      <h3><a href="https://github.com/yashpanpaliya11/commitflix">CommitFlix ↗</a></h3>
+      <p>Which commit broke it? Run two versions of your app side by side to find out.</p>
+      <p><code>npx commitflix demo</code></p>
+      <a href="https://commitflix-demo.vercel.app/">Live demo</a> · <a href="https://www.npmjs.com/package/commitflix">npm</a> · <a href="https://github.com/yashpanpaliya11/commitflix">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/spyfolio-3d.png"><img align="middle" src="assets/spyfolio-3d.webp" width="128" alt=""></picture></a>
+      <h3><a href="https://spyfolio.tech/">Spyfolio ↗</a></h3>
+      <p>Compare SaaS pricing, features and plan limits.</p>
+      <a href="https://spyfolio.tech/">Try it</a> · <a href="https://yashpanpaliya.dev/project/spyfolio">Case study</a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/crm-3d.png"><img align="middle" src="assets/crm-3d.webp" width="128" alt=""></picture></a>
+      <h3><a href="https://github.com/yashpanpaliya11/CRM-Gharpayy">Lead CRM ↗</a></h3>
+      <p>Track leads on a real-time Kanban board.</p>
+      <a href="https://crm-gharpayy.vercel.app/">Live demo</a> · <a href="https://github.com/yashpanpaliya11/CRM-Gharpayy">Source</a>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><strong>More projects</strong></summary>
