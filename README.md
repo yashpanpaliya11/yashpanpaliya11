@@ -1,9 +1,4 @@
-<a href="https://yashpanpaliya.dev/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cafe-orbit.png">
-    <img src="assets/cafe-orbit.gif" width="100%" alt="Yash Panpaliya · Portfolio sections orbiting a café portrait · Visit yashpanpaliya.dev">
-  </picture>
-</a>
+<a href="https://yashpanpaliya.dev/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/orbit.png"><img width="100%" src="assets/orbit.webp" alt="Yash Panpaliya · Full-stack developer and AI builder · Portfolio"></picture></a>
 
 <p align="center">
   <strong><a href="https://yashpanpaliya.dev/">Portfolio</a></strong> &nbsp; / &nbsp;
@@ -12,21 +7,17 @@
   <a href="mailto:yashpanpaliya11@gmail.com">Email</a>
 </p>
 
-I’m **Yash Panpaliya**, a freelance full-stack developer based in Pune, India. I study computer science at Ajeenkya DY Patil University and build tools for developers and small businesses.
+I’m **Yash**, a freelance developer in Pune, India. I build developer tools and voice apps while studying computer science at Ajeenkya DY Patil University.
 
-## Selected work
+## Projects
 
-[![CommitFlix — Run two Git commits side by side](assets/commitflix.svg)](https://github.com/yashpanpaliya11/commitflix)
+<p align="center">
+<a href="https://github.com/yashpanpaliya11/commitflix"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/play.png"><img width="32%" src="assets/play.webp" alt="CommitFlix · Git timeline"></picture></a> <a href="https://spyfolio.tech/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet.png"><img width="32%" src="assets/planet.webp" alt="Spyfolio · SaaS research"></picture></a> <a href="https://yashpanpaliya.dev/project/voice-agent"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sound.png"><img width="32%" src="assets/sound.webp" alt="Hindi Voice Agent · AI scheduling"></picture></a>
+</p>
 
-Track down a regression by running each version in its own Git worktree. Try it with `npx commitflix demo` or open the [live demo](https://commitflix-demo.vercel.app/). [View on npm ↗](https://www.npmjs.com/package/commitflix)
-
-[![Spyfolio — Compare SaaS pricing, limits and features](assets/spyfolio.svg)](https://spyfolio.tech/)
-
-Give Spyfolio a company URL. It finds competing products and shows which features and integrations each plan includes. [Explore Spyfolio ↗](https://spyfolio.tech/)
-
-[![Hindi Voice Agent — Book appointments by phone in Hindi](assets/voice.svg)](https://yashpanpaliya.dev/project/voice-agent)
-
-Callers speak Hindi to an ElevenLabs agent over Twilio. An n8n workflow checks availability and books the appointment in Cal.com. [Read the case study ↗](https://yashpanpaliya.dev/project/voice-agent)
+- **[CommitFlix](https://github.com/yashpanpaliya11/commitflix)** runs two Git commits side by side so you can pinpoint a regression. [Live demo](https://commitflix-demo.vercel.app/) · [npm](https://www.npmjs.com/package/commitflix)
+- **[Spyfolio](https://spyfolio.tech/)** finds competitors from a company URL and compares pricing, plan limits, features and integrations.
+- **[Hindi Voice Agent](https://yashpanpaliya.dev/project/voice-agent)** books appointments over the phone in Hindi using ElevenLabs, Twilio, n8n and Cal.com.
 
 <details>
 <summary><strong>More projects · DukaanMate and SahakarSetu</strong></summary>
@@ -36,10 +27,15 @@ Callers speak Hindi to an ElevenLabs agent over Twilio. An n8n workflow checks a
 
 </details>
 
+## My stack
+
+![React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n](assets/tools.svg)
+
+I also use Express for REST APIs, Firebase for real-time data and retrieval-augmented generation for AI search.
+
 ## Experience
 
-**[Observal](https://github.com/yashpanpaliya11/Observal) · AI Engineering Intern**<br>
-May–July 2026
+**[Observal](https://github.com/yashpanpaliya11/Observal)** · AI Engineering Intern · May–July 2026
 
 I built outreach workflows with Claude and n8n that sent drafts to Telegram for review and delivered notifications over WhatsApp.
 
@@ -47,11 +43,17 @@ I built outreach workflows with Claude and n8n that sent drafts to Telegram for 
 
 I built [Saray & Valley’s order tracking and billing platform](https://tailor-queue.vercel.app/) and worked on a [multilingual hospital website demo](https://novahospitaltest1.vercel.app/).
 
-## Tools I use
+<details>
+<summary>Watch the original café animation from my portfolio</summary>
 
-![React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n](assets/tools.svg)
+<a href="https://yashpanpaliya.dev/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/cafe-orbit.png">
+    <img src="assets/cafe-orbit.gif" width="100%" alt="Yash Panpaliya · Portfolio sections orbiting a café portrait · Visit yashpanpaliya.dev">
+  </picture>
+</a>
 
-I also build REST APIs with Express, use Firebase for real-time data, and connect language models to search with retrieval-augmented generation.
+</details>
 
 ---
 
