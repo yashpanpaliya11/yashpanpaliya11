@@ -29,7 +29,7 @@ I’m **Yash**, a freelance developer in Pune, India. I build developer tools an
 
 ## My stack
 
-![React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n](assets/tools.svg)
+![React, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase and n8n](assets/stack.svg)
 
 I also use Express for REST APIs, Firebase for real-time data and retrieval-augmented generation for AI search.
 
