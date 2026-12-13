@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Yash Panpaliya monogram</title>
+  <path fill="#bf342d" d="M8 3h37l16 16v37a5 5 0 0 1-5 5H19L3 45V8a5 5 0 0 1 5-5Z"/>
+  <g fill="#fffaf7">
+    <path d="M7 17h10l6 11 9-11h10L27 37v7l-9 5V37Z"/>
+    <path fill-rule="evenodd" d="M32 17h16l9 9v8l-8 7h-8v3l-9 5Zm9 9v7h5l5-5-2-2Z"/>
+  </g>
+</svg>

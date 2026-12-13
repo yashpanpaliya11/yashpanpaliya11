@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="42" viewBox="0 0 900 42" fill="none">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: trail 10s linear infinite }
+      @keyframes trail { to { stroke-dashoffset: -1000 } }
+    }
+  </style>
+  <defs>
+    <linearGradient id="ink">
+      <stop stop-color="#a5a5a5" stop-opacity=".15"/>
+      <stop offset=".4" stop-color="#bf342d"/>
+      <stop offset=".6" stop-color="#bf342d"/>
+      <stop offset="1" stop-color="#a5a5a5" stop-opacity=".15"/>
+    </linearGradient>
+    <path id="route" pathLength="1000" d="M0 29H319C352 29 348 11 381 11H519C552 11 548 29 581 29H900"/>
+  </defs>
+  <path d="M319 29H581" stroke="#929292" stroke-width="1.4" opacity=".4"/>
+  <use href="#route" stroke="url(#ink)" stroke-width="2"/>
+  <use href="#route" class="pulse" stroke-dasharray="3 997" stroke-width="5" stroke-linecap="round" stroke="#e7473b"/>
+  <g fill="#cf3931">
+    <circle cx="319" cy="29" r="4"/><circle cx="581" cy="29" r="4"/>
+    <circle cx="397" cy="11" r="4"/><circle cx="503" cy="11" r="4"/>
+    <path d="M450 0Q451 10 462 11Q451 12 450 23Q449 12 438 11Q449 10 450 0"/>
+  </g>
+</svg>
